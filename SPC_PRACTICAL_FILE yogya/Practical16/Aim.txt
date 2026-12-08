@@ -1,0 +1,14 @@
+Practical 16
+Subject: Structured Programming Concepts (26CSE0105)
+Name: YOGYA SHARMA
+
+Aim:
+Write a program to print the following patterns: (a) left-aligned star triangle, (b) right- aligned star triangle.
+
+Concept Used:
+Nested for loops, printing patterns using rows and columns, controlling spaces and stars.
+
+Description:
+This program prints two star triangles of 6 rows using nested loops. The outer loop controls the rows, and the inner loops print the spaces and stars.
+
+Program File: Practical16.c

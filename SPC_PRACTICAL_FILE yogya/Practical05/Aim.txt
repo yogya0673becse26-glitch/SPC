@@ -1,0 +1,14 @@
+Practical 05
+Subject: Structured Programming Concepts (26CSE0105)
+Name: YOGYA SHARMA
+
+Aim:
+Declare variables of different types (int, float, char) and constants. Assign values and print them. Experiment with naming conventions and scope.
+
+Concept Used:
+Variables and constants (const, #define), data types int/float/char, identifier naming rules, global vs local scope.
+
+Description:
+This program declares int, float and char variables along with constants and prints their values. It also shows that a local variable inside a block hides a global variable with the same name.
+
+Program File: Practical05.c

@@ -1,0 +1,14 @@
+Practical 15
+Subject: Structured Programming Concepts (26CSE0105)
+Name: YOGYA SHARMA
+
+Aim:
+Write the following programs using switch case statement: (i) To check that an input alphabet is vowel or consonant (ii) To check whether a number is positive, negative or zero.
+
+Concept Used:
+switch-case statement, grouping of cases (fall-through), default case, and using expressions in switch.
+
+Description:
+This program uses switch-case for two tasks. It first checks whether an input character is a vowel, a consonant or not an alphabet. It then checks whether a number is positive, negative or zero.
+
+Program File: Practical15.c

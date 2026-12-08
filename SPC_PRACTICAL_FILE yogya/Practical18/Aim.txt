@@ -1,0 +1,14 @@
+Practical 18
+Subject: Structured Programming Concepts (26CSE0105)
+Name: YOGYA SHARMA
+
+Aim:
+Write programs for: (a) printing first 10 Fibonacci numbers, (b) sum of even numbers till N, (c) use break/continue/goto in a loop.
+
+Concept Used:
+Loops, jump statements break, continue and goto, with labels.
+
+Description:
+This program prints the first 10 Fibonacci numbers and finds the sum of even numbers up to N. It also shows that continue skips one step, break stops the loop and goto jumps to a label.
+
+Program File: Practical18.c

@@ -1,0 +1,14 @@
+Practical 07
+Subject: Structured Programming Concepts (26CSE0105)
+Name: YOGYA SHARMA
+
+Aim:
+Implement a program to perform arithmetic, relational, logical, assignment, increment/decrement, and bitwise operations. Display results clearly.
+
+Concept Used:
+Arithmetic, relational, logical, assignment, increment/decrement and bitwise operators in C.
+
+Description:
+This program applies arithmetic, relational, logical, assignment, increment/decrement and bitwise operators on sample values and prints each result. In relational and logical operations, 1 means true and 0 means false.
+
+Program File: Practical07.c

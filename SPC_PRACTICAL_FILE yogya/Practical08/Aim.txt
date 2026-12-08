@@ -1,0 +1,14 @@
+Practical 08
+Subject: Structured Programming Concepts (26CSE0105)
+Name: YOGYA SHARMA
+
+Aim:
+Write a program using ternary operator to find the maximum of three numbers. Perform type casting between int, float, and char types.
+
+Concept Used:
+Conditional (ternary) operator ?:, implicit and explicit type casting between int, float and char.
+
+Description:
+This program takes three numbers and finds the largest one using the ternary operator. It then converts values between int, float and char to show how type casting works.
+
+Program File: Practical08.c

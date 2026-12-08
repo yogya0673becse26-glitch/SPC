@@ -1,0 +1,14 @@
+Practical 09
+Subject: Structured Programming Concepts (26CSE0105)
+Name: YOGYA SHARMA
+
+Aim:
+Write a program to evaluate each of the following equations. (i) V = u + at (ii) S = ut + 1/2 at^2 (iii) T = 2*a + sqrt(b) + 9c (iv) H = sqrt(b^2 + p^2)
+
+Concept Used:
+Arithmetic expressions, operator precedence, float arithmetic and math library functions sqrt() and pow() from <math.h>.
+
+Description:
+This program takes values from the user and solves four equations: final velocity, distance, an expression with a square root, and the hypotenuse. It uses sqrt() and pow() from math.h.
+
+Program File: Practical09.c

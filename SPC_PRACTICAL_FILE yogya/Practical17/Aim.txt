@@ -1,0 +1,14 @@
+Practical 17
+Subject: Structured Programming Concepts (26CSE0105)
+Name: YOGYA SHARMA
+
+Aim:
+Write the program to print the following pattern: the multiplication table pattern (6 x 6) shown in the lab plan.
+
+Concept Used:
+Nested for loops, multiplication of row and column indices, formatted output using field width.
+
+Description:
+This program prints a 6 x 6 multiplication table using nested loops. Each value is the row number multiplied by the column number.
+
+Program File: Practical17.c

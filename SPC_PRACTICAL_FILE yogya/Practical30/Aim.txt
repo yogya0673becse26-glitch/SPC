@@ -1,0 +1,14 @@
+Practical 30
+Subject: Structured Programming Concepts (26CSE0105)
+Name: YOGYA SHARMA
+
+Aim:
+Write a menu driven program to show the use of in-built string functions like strlen, strcat, strcpy, strcmp, strrev etc.
+
+Concept Used:
+Strings in C, <string.h> functions strlen(), strcat(), strcpy(), strcmp(), a reverse function (strrev is not in standard C), menu-driven program with do-while and switch.
+
+Description:
+This program takes two strings and shows a menu of string operations: length, joining, copying, comparing and reversing. The menu repeats until the user chooses Exit.
+
+Program File: Practical30.c

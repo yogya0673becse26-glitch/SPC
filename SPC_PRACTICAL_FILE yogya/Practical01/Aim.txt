@@ -1,0 +1,14 @@
+Practical 01
+Subject: Structured Programming Concepts (26CSE0105)
+Name: YOGYA SHARMA
+
+Aim:
+Install C compiler (GCC/Code::Blocks), set up IDE, compile and run the first "Hello, World!" program. Understand program structure, preprocessors, and compilation flow.
+
+Concept Used:
+Installing GCC / Code::Blocks, program structure of a C program (preprocessor directive, main() function, statements), and the compilation flow: preprocessing, compilation, assembling and linking.
+
+Description:
+This program prints "Hello, World!" on the screen. It shows the basic parts of a C program: the header file, the main() function, printf() and return 0. The code is compiled with GCC into an executable file and then run.
+
+Program File: Practical01.c

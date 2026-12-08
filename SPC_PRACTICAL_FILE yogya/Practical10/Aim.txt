@@ -1,0 +1,14 @@
+Practical 10
+Subject: Structured Programming Concepts (26CSE0105)
+Name: YOGYA SHARMA
+
+Aim:
+Create a program that calculates grades based on marks using if-else and else-if ladder. Implement a switch-case for displaying grade remarks.
+
+Concept Used:
+Decision making with if-else and else-if ladder, switch-case statement with break and default.
+
+Description:
+This program takes marks from 0 to 100 and assigns a grade using an else-if ladder. A switch-case then prints a remark for that grade. Marks outside the range are rejected.
+
+Program File: Practical10.c

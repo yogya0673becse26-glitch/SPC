@@ -1,0 +1,14 @@
+Practical 02
+Subject: Structured Programming Concepts (26CSE0105)
+Name: YOGYA SHARMA
+
+Aim:
+Write a simple C program to print "Hello, C!" on the screen. Include comments, experiment with main() function and basic syntax. Compile and run the program.
+
+Concept Used:
+Basic syntax of C, the main() function, printf() for output, single-line (//) and multi-line (/* */) comments.
+
+Description:
+This program prints "Hello, C!" on the screen. It uses single-line and multi-line comments to explain the code. The compiler ignores comments, so they do not change the output.
+
+Program File: Practical02.c

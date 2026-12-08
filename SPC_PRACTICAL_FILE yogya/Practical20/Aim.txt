@@ -1,0 +1,14 @@
+Practical 20
+Subject: Structured Programming Concepts (26CSE0105)
+Name: YOGYA SHARMA
+
+Aim:
+Write user-defined functions for (a) calculating factorial, (b) checking prime number, and (c) swapping two numbers.
+
+Concept Used:
+User-defined functions, call by value and call by reference (pointers), return types, recursion-free factorial.
+
+Description:
+This program uses three user-defined functions: one finds the factorial, one checks for a prime number and one swaps two numbers. Swapping uses pointers so that the original values change.
+
+Program File: Practical20.c

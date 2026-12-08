@@ -1,0 +1,14 @@
+Practical 04
+Subject: Structured Programming Concepts (26CSE0105)
+Name: YOGYA SHARMA
+
+Aim:
+Write a C program to take user input of name, age, and marks in three subjects. Print the details in a formatted way.
+
+Concept Used:
+Input using scanf() and fgets(), format specifiers (%s, %d, %f), field width and precision for formatted output.
+
+Description:
+This program takes the name, age and marks of three subjects from the user. It calculates the total and average, then prints all details in a neat, aligned format.
+
+Program File: Practical04.c

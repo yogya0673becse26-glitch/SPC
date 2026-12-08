@@ -1,0 +1,14 @@
+Practical 29
+Subject: Structured Programming Concepts (26CSE0105)
+Name: YOGYA SHARMA
+
+Aim:
+Implement in C to store the information of five employees using both concepts i.e. array of structure and array within structure.
+
+Concept Used:
+Array of structures, array inside a structure (name string and monthly salary array), nested loops.
+
+Description:
+This program stores the ID, name and last three months' salary of five employees. It uses an array of structures with a salary array inside each one, and prints each employee's total.
+
+Program File: Practical29.c

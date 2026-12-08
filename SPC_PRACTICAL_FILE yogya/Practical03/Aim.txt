@@ -1,0 +1,14 @@
+Practical 03
+Subject: Structured Programming Concepts (26CSE0105)
+Name: YOGYA SHARMA
+
+Aim:
+Write a program using macros and preprocessor directives. Use #define to create constants and include stdio.h. Demonstrate the effect of comments in your code.
+
+Concept Used:
+Preprocessor directives (#include, #define), symbolic constants, macros with arguments, and the effect of comments (ignored by the compiler).
+
+Description:
+This program uses #define to create the constants PI and MAX and the macro SQUARE(x). The preprocessor replaces these names before compilation. The program then calculates the area of a circle with radius 5.
+
+Program File: Practical03.c

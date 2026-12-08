@@ -1,0 +1,14 @@
+Practical 26
+Subject: Structured Programming Concepts (26CSE0105)
+Name: YOGYA SHARMA
+
+Aim:
+Implement a structure for student details. Store multiple students in an array and display their information.
+
+Concept Used:
+Structures, array of structures, accessing members using the dot operator.
+
+Description:
+This program uses a structure to hold the roll number, name and marks of a student. It stores three students in an array of structures and displays them as a table.
+
+Program File: Practical26.c

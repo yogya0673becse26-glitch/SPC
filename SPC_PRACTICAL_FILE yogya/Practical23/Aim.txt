@@ -1,0 +1,14 @@
+Practical 23
+Subject: Structured Programming Concepts (26CSE0105)
+Name: YOGYA SHARMA
+
+Aim:
+Practice while an array of integers is given, find all duplicates in the array.
+
+Concept Used:
+Arrays, nested loops for comparison, flag variables to avoid repeated printing of a duplicate.
+
+Description:
+This program searches a given integer array for repeated values using nested loops. It prints each duplicate once, along with how many times it appears.
+
+Program File: Practical23.c

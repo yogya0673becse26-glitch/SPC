@@ -1,0 +1,14 @@
+Practical 25
+Subject: Structured Programming Concepts (26CSE0105)
+Name: YOGYA SHARMA
+
+Aim:
+Use array concept to find transpose of a Matrix.
+
+Concept Used:
+Two-dimensional arrays, swapping row and column indices to obtain the transpose.
+
+Description:
+This program takes a matrix and finds its transpose by changing rows into columns. It prints both the original and the transposed matrix.
+
+Program File: Practical25.c

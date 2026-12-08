@@ -1,0 +1,14 @@
+Practical 21
+Subject: Structured Programming Concepts (26CSE0105)
+Name: YOGYA SHARMA
+
+Aim:
+Experiment with auto, static, register, and extern variables.
+
+Concept Used:
+Storage classes in C: auto, static, register and extern, along with their scope, lifetime and default values.
+
+Description:
+This program shows the four storage classes. The auto variable starts again on every function call, the static variable keeps its value, register asks for fast storage and extern refers to a global variable.
+
+Program File: Practical21.c

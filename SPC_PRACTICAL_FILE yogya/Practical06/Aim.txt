@@ -1,0 +1,14 @@
+Practical 06
+Subject: Structured Programming Concepts (26CSE0105)
+Name: YOGYA SHARMA
+
+Aim:
+Write a program to demonstrate different data types and type modifiers. Print sizes using sizeof() and perform sample arithmetic operations.
+
+Concept Used:
+Data types (char, int, float, double), type modifiers (short, long, signed, unsigned), the sizeof operator and arithmetic operators.
+
+Description:
+This program prints the size of different data types using sizeof() and shows values stored with type modifiers. It also performs addition, subtraction, multiplication, division and remainder on two numbers.
+
+Program File: Practical06.c

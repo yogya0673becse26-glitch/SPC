@@ -1,0 +1,14 @@
+Practical 28
+Subject: Structured Programming Concepts (26CSE0105)
+Name: YOGYA SHARMA
+
+Aim:
+Create a program to add two complex numbers using the concept of structures in C.
+
+Concept Used:
+Structures, structure variables, passing and returning structures from functions, complex number addition.
+
+Description:
+This program stores two complex numbers in structures. A function adds their real parts and imaginary parts separately and returns the result.
+
+Program File: Practical28.c

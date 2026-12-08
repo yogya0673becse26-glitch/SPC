@@ -1,0 +1,14 @@
+Practical 14
+Subject: Structured Programming Concepts (26CSE0105)
+Name: YOGYA SHARMA
+
+Aim:
+Implement a program to generate the Fibonacci series.
+
+Concept Used:
+Fibonacci series, iterative generation using a loop and three variables.
+
+Description:
+This program prints the Fibonacci series up to the number of terms entered by the user. The series starts with 0 and 1, and each next term is the sum of the previous two.
+
+Program File: Practical14.c

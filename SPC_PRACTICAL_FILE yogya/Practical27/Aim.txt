@@ -1,0 +1,14 @@
+Practical 27
+Subject: Structured Programming Concepts (26CSE0105)
+Name: YOGYA SHARMA
+
+Aim:
+Create a program to add two distances in inch & feet using the concept of structures.
+
+Concept Used:
+Structures to group related data (feet and inches), passing structures, carry handling (12 inches = 1 foot).
+
+Description:
+This program adds two distances given in feet and inches using a structure. If the total inches reach 12 or more, 12 inches are converted into 1 foot.
+
+Program File: Practical27.c

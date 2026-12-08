@@ -1,0 +1,14 @@
+Practical 13
+Subject: Structured Programming Concepts (26CSE0105)
+Name: YOGYA SHARMA
+
+Aim:
+Create a program to count the digits in a number and then print the reverse of the number also.
+
+Concept Used:
+while loop, modulus (%) and division (/) operators to extract digits, building the reversed number.
+
+Description:
+This program takes a number and extracts its digits one by one using % and /. It counts the digits and builds the reversed number. For example, 1234 has 4 digits and its reverse is 4321.
+
+Program File: Practical13.c

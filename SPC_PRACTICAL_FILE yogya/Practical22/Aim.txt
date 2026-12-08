@@ -1,0 +1,14 @@
+Practical 22
+Subject: Structured Programming Concepts (26CSE0105)
+Name: YOGYA SHARMA
+
+Aim:
+Create a program to store marks of students in an array, calculate total, average, and find highest/lowest marks. Also implement a 2D array for matrix addition.
+
+Concept Used:
+One-dimensional arrays, traversal, total/average/max/min, two-dimensional arrays and matrix addition.
+
+Description:
+This program stores student marks in an array and finds the total, average, highest and lowest marks. It also adds two 2 x 2 matrices using 2D arrays.
+
+Program File: Practical22.c

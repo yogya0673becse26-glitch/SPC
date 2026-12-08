@@ -1,0 +1,14 @@
+Practical 11
+Subject: Structured Programming Concepts (26CSE0105)
+Name: YOGYA SHARMA
+
+Aim:
+Create a program using while loop to print the sum of first n natural numbers.
+
+Concept Used:
+Looping with the while statement, accumulator variable, loop condition and increment.
+
+Description:
+This program takes a number n and adds all natural numbers from 1 to n using a while loop. For example, if n is 5, the sum is 15.
+
+Program File: Practical11.c

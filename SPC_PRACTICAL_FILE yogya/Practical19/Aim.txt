@@ -1,0 +1,14 @@
+Practical 19
+Subject: Structured Programming Concepts (26CSE0105)
+Name: YOGYA SHARMA
+
+Aim:
+Write program to Display Prime Numbers Between Intervals Using Function.
+
+Concept Used:
+User-defined functions, function prototype, return values, nested loops and prime number logic.
+
+Description:
+This program takes a lower and upper limit and prints all prime numbers in that range. A separate function isPrime() checks each number.
+
+Program File: Practical19.c

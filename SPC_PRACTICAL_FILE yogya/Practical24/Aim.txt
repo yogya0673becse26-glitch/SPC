@@ -1,0 +1,14 @@
+Practical 24
+Subject: Structured Programming Concepts (26CSE0105)
+Name: YOGYA SHARMA
+
+Aim:
+Create a program to Multiply Two Matrices Using Multi-Dimensional Arrays.
+
+Concept Used:
+Two-dimensional arrays, nested loops (three levels), matrix multiplication rule (rows x columns).
+
+Description:
+This program multiplies two matrices entered by the user. Multiplication is possible only when the columns of the first matrix equal the rows of the second.
+
+Program File: Practical24.c

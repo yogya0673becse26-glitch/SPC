@@ -1,0 +1,14 @@
+Practical 12
+Subject: Structured Programming Concepts (26CSE0105)
+Name: YOGYA SHARMA
+
+Aim:
+Create a program to check a number is Armstrong or not using for loop.
+
+Concept Used:
+for loop, extracting digits using % and /, counting digits, power calculation and Armstrong number logic.
+
+Description:
+This program checks whether a number is an Armstrong number. It raises each digit to the power of the total number of digits and adds the results. If the sum equals the original number, as in 153, it is an Armstrong number.
+
+Program File: Practical12.c
